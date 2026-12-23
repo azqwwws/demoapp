@@ -1,0 +1,7 @@
+services:
+  demoapp:
+    build: .
+    container_name: demoapp-container
+    ports:
+      - "8080:80"
+    restart: unless-stopped

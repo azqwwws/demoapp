@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DemoApp</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<div id="toastContainer" class="toast-container" aria-live="polite"></div>
+<body>
+
+    <header class="header">
+        <div class="container header-content">
+            <a href="#" class="logo">DemoApp</a>
+
+            <nav class="navigation">
+                <a href="#home">Пункт1</a>
+                <a href="#features">Пункт2</a>
+                <a href="#about">Пункт3</a>
+            </nav>
+
+            <button class="settings-button" id="openSettings">
+                ⚙ Налаштування
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="container">
+                <span class="label">Демонстраційний застосунок</span>
+
+                <h1>Це DemoApp</h1>
+
+                <p>
+                    Це вебзастосунок де можна змінити налаштування
+                    зовнішнього вигляду.
+                </p>
+
+                <button class="primary-button" id="heroSettings">
+                    Налаштування
+                </button>
+            </div>
+        </section>
+
+        <section class="features container" id="features">
+            <h2>Можливості</h2>
+
+            <div class="feature-grid">
+                <article class="feature-card">
+                    <h3>Оформлення</h3>
+                    <p>Тут можна змінити тему, розмір тексту та вимкнути анімації!!</p>
+                </article>
+
+                <article class="feature-card">
+                    <h3>Мови</h3>
+                    <p>Не біда! Можна обрати англійську або українську мову.</p>
+                </article>
+
+                <article class="feature-card">
+                    <h3>Сповіщення</h3>
+                    <p>Можна вимкнути сповіщення.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="about container" id="about">
+            <h2>Про DemoApp</h2>
+            <p>
+                Усі зміни зберігаються і при наступному увімкненні будуть такими ж.
+            </p>
+        </section>
+    </main>
+
+<div class="settings-overlay" id="settingsOverlay"></div>
+
+<aside class="settings-panel" id="settingsPanel">
+
+    <div class="settings-header">
+        <div>
+            <span class="settings-label">PERSONALIZATION</span>
+            <h2>Налаштування</h2>
+        </div>
+
+        <button class="close-settings" id="closeSettings">
+            &times;
+        </button>
+    </div>
+
+    <div class="settings-content">
+        <section class="settings-group">
+            <h3>Зовнішній вигляд</h3>
+
+            <div class="setting-item">
+                <div class="setting-info">
+                    <strong>Тема оформлення</strong>
+                    <p>Виберіть зручний режим інтерфейсу</p>
+                </div>
+
+                <select id="themeSelect">
+                    <option value="light">Світла</option>
+                    <option value="dark">Темна</option>
+                    <option value="system">Системна</option>
+                </select>
+            </div>
+
+            <div class="setting-item">
+                <div class="setting-info">
+                    <strong>Розмір тексту</strong>
+                    <p>Налаштуйте розмір тексту</p>
+                </div>
+
+                <select id="fontSizeSelect">
+                    <option value="small">Малий</option>
+                    <option value="medium">Стандартний</option>
+                    <option value="large">Великий</option>
+                </select>
+            </div>
+        </section>
+
+        <section class="settings-group">
+            <h3>Мова</h3>
+
+            <div class="setting-item">
+                <div class="setting-info">
+                    <strong>Мова інтерфейсу</strong>
+                    <p>Виберіть мову застосунку</p>
+                </div>
+
+                <select id="languageSelect">
+                    <option value="uk">Українська</option>
+                    <option value="en">English</option>
+                </select>
+            </div>
+        </section>
+
+        <section class="settings-group">
+            <h3>Поведінка застосунку</h3>
+
+            <div class="setting-item">
+                <div class="setting-info">
+                    <strong>Сповіщення</strong>
+                    <p>Показувати повідомлення про зміни</p>
+                </div>
+
+                <label class="switch">
+                    <input type="checkbox" id="notificationsToggle">
+                    <span class="slider"></span>
+                </label>
+            </div>
+
+
+            <div class="setting-item">
+                <div class="setting-info">
+                    <strong>Анімації</strong>
+                    <p>Використовувати анімації інтерфейсу</p>
+                </div>
+
+                <label class="switch">
+                    <input type="checkbox" id="animationsToggle">
+                    <span class="slider"></span>
+                </label>
+            </div>
+        </section>
+
+        <section class="settings-group">
+            <h3>Додатково</h3>
+
+            <button class="reset-button" id="resetSettings">
+                Скинути налаштування
+            </button>
+        </section>
+
+    </div>
+
+</aside>
+
+    <footer class="footer">
+        <p>2026 DemoApp</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
